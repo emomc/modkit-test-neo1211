@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "emcneo"
+version = "1.0.0"
+displayName = "EMC Test NeoForge"
+authors = "EMC Team"
+description = '''NeoForge 1.21.1 acceptance test'''
+logoFile = "assets/emcneo/icon.png"
+
+[[dependencies.emcneo]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.emcneo]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
